@@ -1,0 +1,95 @@
+@import 'tailwindcss';
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root {
+  --font-Primary: "Inconsolata", monospace
+  --font-playfair: 'Playfair Display', serif;
+  --color-secondary: #484848;
+  --text-primary: #8a8a8a;
+  --transition: all 0.3s ease;
+  --swiper-theme-color: #000000;
+  --swiper-navigation-color: #000000;
+  --swiper-pagination-color: #000000;
+}
+@theme{
+  --color-secondary: var(--color-secondary)
+}
+* {
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+body {
+  font-family: var(--font-Primary);
+  background-color: #fff;
+}
+.h3 {
+  font-size: 2.5rem;
+  font-weight: 500;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-playfair);
+  color: var(--color-secondary);
+}
+p {
+  color: var(--text-primary);
+}
+
+.btn{
+  background-color: #000;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.btn:hover{
+  color: var(--color-gray-300);
+  transform: scale(1.02);
+  box-shadow: 0px 8px 15px #8a8a8a4f;
+
+}
+.btn:active{
+  color: var(--color-gray-300);
+  transform: scale(0.95);
+  box-shadow: 0px 8px 15px #8a8a8a4f;
+
+}
+
+/* Custom scrollbar for dark theme */
+
+
+::-webkit-scrollbar{
+  width: 6px;
+}
+::-webkit-scrollbar-track{
+  background: transparent;
+  border-radius: 6px;
+
+}
+::-webkit-scrollbar-thumb{
+  background:  #484848;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover{
+  background: #072635c9
+}
+
+@layer components {
+  .checkout-input {
+    @apply w-full px-5 py-3 rounded-xl bg-white border border-gray-200 text-gray-900 
+           placeholder-gray-400 outline-none focus:ring-2 focus:ring-black/5 
+           focus:border-gray-400 transition-all duration-200;
+  }
+
+  .auth-input {
+    @apply w-full px-4 py-3 mt-0.5 rounded-xl bg-gray-50 border border-gray-100 text-gray-900 
+           placeholder-gray-400 outline-none focus:ring-2 focus:ring-gray-300 
+           transition-all duration-200;
+  }
+}
