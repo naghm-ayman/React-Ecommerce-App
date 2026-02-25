@@ -1,16 +1,98 @@
-# React + Vite
+🛍 React E-Commerce Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fully responsive and scalable E-Commerce web application built using the modern React ecosystem.
+This project focuses on clean architecture, proper state management separation, and performance optimization.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🛠 Tech Stack
 
-## React Compiler
+React – Component-based UI development
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React Router – Dynamic client-side routing
 
-## Expanding the ESLint configuration
+Tailwind CSS – Mobile-first responsive styling
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Zustand – Global client state management
+
+React Query – Server state management, caching & synchronization
+
+Vite – Fast development & optimized builds
+
+✨ Key Features
+
+Product listing with dynamic routing
+
+Product details page
+
+Shopping cart management
+
+Wishlist functionality
+
+Client-side authentication flow
+
+Protected routes with redirect handling
+
+Responsive design (Mobile-first approach)
+
+Clean and reusable component structure
+
+🧠 Architecture Highlights
+
+This project follows a clear separation of concerns:
+
+🔹 Server State
+
+Handled using React Query:
+
+API data fetching
+
+Caching
+
+Background synchronization
+
+Loading & error handling
+
+🔹 Client Global State
+
+Handled using Zustand:
+
+Cart state
+
+Wishlist state
+
+Authentication state
+
+This separation improves scalability, maintainability, and performance.
+
+
+🔐 Authentication Flow
+
+Client-side authentication logic
+
+Protected routes
+
+Redirect handling using React Router
+
+State persistence via Zustand
+
+🎯 What I Focused On
+
+Scalable frontend architecture
+
+Separation between server & client state
+
+Performance optimization using caching
+
+Clean UI implementation using Tailwind CSS
+
+Reusable and maintainable code structure
+
+📌 Future Improvements
+
+Payment gateway integration
+
+Admin dashboard
+
+Unit & integration testing
+
+Backend authentication integration
